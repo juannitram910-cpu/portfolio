@@ -1,0 +1,145 @@
+body{
+    background-color:#25274d;
+    padding:0;
+    margin:0;
+    overflow:hidden;
+}
+.navbar {
+    background-color:#fafafa;
+    background-image:url("white.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    color:black;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px 40px;
+    margin:0;
+    font-family: "DM sans" , sans-serif;
+    
+
+}
+.navbar h1{
+    margin:0;
+    padding-left:17%;
+    text-align:center;
+    font-size:3em;
+    flex:1;
+    
+}
+.navbar a{
+    text-decoration:none;
+    color:black;
+}
+
+.nav{
+    display:flex;
+    gap:1em;
+    font-weight:600;
+    
+}
+
+.nav a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+.showcase {
+    position:relative;
+    width: 100vw;
+    height: 100vh;
+    overflow:hidden;
+}
+
+.fade {
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit: contain;
+    opacity:1;
+    animation: fade 12s infinite;
+}
+
+.fade img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;              
+  object-position: center;
+  align-items:center;
+  display:block;
+  filter:blur(8px);
+  transform:scale(1.05);
+}
+
+@keyframes fade {
+    0% { opacity: 0; }
+    25% {opacity: 1; }
+    50% {opacity: 1; }
+    75% {opacity: 0; }
+    100% {opacity:0;}
+
+}
+
+.fade:nth-child(1){
+    animation-delay: 0s;
+}
+
+.fade:nth-child(2){
+    animation-delay:3s;
+}
+
+.fade:nth-child(3){
+    animation-delay: 6s;
+}
+
+.fade:nth-child(4){
+    animation-delay: 9s;
+}
+
+.fade:nth-child(5){
+    animation-delay: 12s;
+}
+
+.portfolio,
+.portfolio1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-family: "DM sans" , sans-serif;
+    font-size: 8em;
+    font-weight:1000;
+    font-style:italic;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 20px rgba(0, 0, 0, 0.7);
+    z-index: 10;
+    padding-left:0.5em;
+
+}
+.portfolio2 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-family: "DM sans" , sans-serif;
+    font-size:1em;
+    font-weight:500;
+    text-shadow: 3px 3px 20px rgba(0, 0, 0, 0.7);
+    z-index: 10;
+    padding-left:0.5em;
+}
+
+.portfolio {
+  top: 15%;
+}
+
+.portfolio1 {
+  top: 30%;
+}
+
+.portfolio2 {
+    top:85%;
+}
